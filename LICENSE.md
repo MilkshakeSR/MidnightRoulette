@@ -1,6 +1,6 @@
 # License
 
-Copyright © 2026 Steven Robertson. All rights reserved.
+Copyright © 2026 Milkshake Studio. All rights reserved.
 
 Midnight Roulette is free to download and play for personal use. You may not redistribute, sell, modify or
 reverse-engineer the game or its artwork, music and sounds without written permission.

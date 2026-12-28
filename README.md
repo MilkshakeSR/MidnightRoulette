@@ -77,4 +77,4 @@ Version history: [Releases](https://github.com/MilkshakeSR/MidnightRoulette/rele
 
 ---
 
-© 2026 Steven Robertson. All rights reserved. See [LICENSE.md](LICENSE.md).
+© 2026 Milkshake Studio. All rights reserved. See [LICENSE.md](LICENSE.md).
